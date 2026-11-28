@@ -18,7 +18,7 @@
 #   setup: one manual step       at most 120 characters, shown after install; a URL becomes a link
 #   data: ~/PATH                 a folder it creates (config, cache); delete-data removes them
 #
-# Private repos stay out: other people can not clone them.
+# A private repo may be listed: people without access do not see it, but its name is public.
 
 [Software]
 yt-dlp-gui Ritze03/yt-dlp-gui "Lean Go + Gio desktop GUI for yt-dlp"
@@ -59,6 +59,9 @@ teamspeak-6-mods Ritze03/teamspeak-6-mods "Opt-in mods for the TeamSpeak 6 clien
   setup: Then start teamspeak-6-mods and open Settings -> Mods
   data: ~/.config/ts6-mods
   data: ~/.local/state/ts6-mods
+spotagui Ritze03/spotagui "Native Spotify window (egui) on spotatui's engine"
+  data: ~/.config/spotagui
+  data: ~/.cache/spotagui
 
 [Helpers]
 ritz-get Ritze03/ritz-get "Install, update and remove Ritze03's programs, built from source"

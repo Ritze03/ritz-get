@@ -111,8 +111,8 @@ detected, so this is safe to run from cron.
 
 The list is [`programs`](programs) in this repo: sections, programs (`NAME OWNER/REPO "description"`)
 and websites (`NAME URL "description"`). The file explains its own format. Adding an entry is a
-commit to that file; everyone gets it with their next `ritz-get update`. Programs in private repos
-can't be cloned by other people, so they stay out.
+commit to that file; everyone gets it with their next `ritz-get update`. A private repo may be listed:
+people without access don't see it, but its name is public.
 
 ## For program repos
 

@@ -30,7 +30,7 @@
 
 ## Using it
 
-Add or change an entry in `programs`, then `ritz-get list` shows it. Private repos stay out because other people cannot clone them (header of `programs`).
+Add or change an entry in `programs`, then `ritz-get list` shows it. A private repo may be listed: people without access get it reported `unreachable` and hidden (`superdoc/commands/list.md`), but listing makes its name public (header of `programs`). *Why:* the owner chose to list a private program; SPEC.md already allowed private repos, the old manifest header was stricter than the spec.
 
 ## Related links
 
