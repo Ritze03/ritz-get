@@ -62,6 +62,10 @@ teamspeak-6-mods Ritze03/teamspeak-6-mods "Opt-in mods for the TeamSpeak 6 clien
 spotagui Ritze03/spotagui "Native Spotify window (egui) on spotatui's engine"
   data: ~/.config/spotagui
   data: ~/.cache/spotagui
+cs2-compat Ritze03/cs2-compat "CS2 callout maps, grenade lineups and text strats (no game link)"
+  title: CS2 Compat
+  data: ~/.config/cs2-compat
+  data: ~/.local/share/cs2-compat
 
 [Helpers]
 ritz-get Ritze03/ritz-get "Install, update and remove Ritze03's programs, built from source"

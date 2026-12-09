@@ -7,6 +7,11 @@ All notable user-facing changes, newest first. Categories:
 **Removed** (things taken out),
 **Info** (notes worth knowing).
 
+## 2026-12-09
+
+### Added
+- **CS2 Compat**: added to the list of programs.
+
 ## 2026-11-28
 
 ### Added
